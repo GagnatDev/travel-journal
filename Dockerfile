@@ -26,6 +26,8 @@ ENV VITE_GIT_SHA=$VITE_GIT_SHA
 RUN pnpm --filter @travel-journal/shared build
 RUN pnpm --filter @travel-journal/server build
 RUN pnpm --filter @travel-journal/client build
+# Fail the image build if React dev code or the debug Workbox SW leaked in (#166).
+RUN pnpm --filter @travel-journal/client check:prod-bundle
 
 FROM node:24.23.0-slim AS runtime
 

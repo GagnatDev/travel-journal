@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -p tsconfig.json && vite build",
+    "check:prod-bundle": "node scripts/check-production-bundle.mjs",
     "build:analyze": "ANALYZE=1 tsc -p tsconfig.json && ANALYZE=1 vite build",
     "preview": "vite preview",
     "test": "vitest run",
@@ -46,7 +47,7 @@
     "postcss": "^8.5.34",
     "rollup-plugin-visualizer": "^7.3.0",
     "tailwindcss": "^3.4.19",
-    "vite": "8.3.8",
+    "vite": "8.4.1",
     "vitest": "^5.1.2"
   }
 }
