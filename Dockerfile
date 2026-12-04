@@ -1,4 +1,4 @@
-FROM node:24.22.3-slim AS builder
+FROM node:24.23.0-slim AS builder
 
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 RUN corepack enable
@@ -27,7 +27,7 @@ RUN pnpm --filter @travel-journal/shared build
 RUN pnpm --filter @travel-journal/server build
 RUN pnpm --filter @travel-journal/client build
 
-FROM node:24.22.3-slim AS runtime
+FROM node:24.23.0-slim AS runtime
 
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 RUN corepack enable
