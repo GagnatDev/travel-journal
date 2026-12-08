@@ -93,6 +93,8 @@ jobs:
       - run: pnpm --filter @travel-journal/shared build
       - run: pnpm --filter @travel-journal/server build
       - run: pnpm --filter @travel-journal/client build
+      - name: Check production bundle for dev code (issue #166)
+        run: pnpm --filter @travel-journal/client check:prod-bundle
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm e2e:ci
       - name: Upload Playwright report
