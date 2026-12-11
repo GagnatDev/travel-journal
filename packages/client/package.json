@@ -13,15 +13,15 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@tanstack/react-query": "5.108.4",
-    "@tanstack/react-virtual": "^3.14.31",
+    "@tanstack/react-query": "5.108.7",
+    "@tanstack/react-virtual": "^3.14.33",
     "@travel-journal/shared": "workspace:*",
     "axios": "^1.22.0",
     "date-fns": "^4.4.0",
-    "i18next": "27.2.10",
+    "i18next": "27.2.11",
     "i18next-browser-languagedetector": "^8.3.1",
     "idb": "^8.0.4",
-    "mapbox-gl": "3.36.0",
+    "mapbox-gl": "3.36.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^18.0.3",
@@ -43,11 +43,11 @@
     "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "10.7.1",
     "jsdom": "^31.0.1",
-    "msw": "^3.0.8",
+    "msw": "^3.0.10",
     "postcss": "^8.5.34",
     "rollup-plugin-visualizer": "^7.3.0",
     "tailwindcss": "^3.4.19",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vitest": "^5.1.2"
   }
 }
