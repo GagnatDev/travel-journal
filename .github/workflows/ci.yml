@@ -57,10 +57,10 @@ jobs:
     needs: [unit]
     services:
       mongodb:
-        # Pin 8.3.17 (not floating `mongo:8`, not MongoDB 9). 8.3.16+ honors
+        # Pin 8.3.18 (not floating `mongo:8`, not MongoDB 9). 8.3.16+ honors
         # Ubuntu's kernel signature, so runners whose uname is 7.0.0-azure
         # start (SERVER-121912 / SERVER-131779). 8.3.13 still exits there.
-        image: mongo:8.3.17
+        image: mongo:8.3.18
         ports:
           - 27019:27017
         options: >-

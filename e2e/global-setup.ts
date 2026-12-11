@@ -62,8 +62,8 @@ async function startIsolatedInfrastructure() {
   const databaseName = `travel-journal-e2e-${runId}`;
   const bucketName = `travel-journal-e2e-${runId}`;
 
-  // Same pin as CI and Compose: mongo 8.3.17 (8.3.16+ starts on Ubuntu uname 7.0.0).
-  const mongoContainer = await new GenericContainer('mongo:8.3.17')
+  // Same pin as CI and Compose: mongo 8.3.18 (8.3.16+ starts on Ubuntu uname 7.0.0).
+  const mongoContainer = await new GenericContainer('mongo:8.3.18')
     .withExposedPorts(27017)
     .withWaitStrategy(Wait.forLogMessage('Waiting for connections'))
     .start();
