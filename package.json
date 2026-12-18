@@ -1,7 +1,7 @@
 {
   "name": "travel-journal",
   "private": true,
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.0",
   "engines": {
     "node": ">=24.24.0 <25"
   },
@@ -17,15 +17,15 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "1.65.2",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@playwright/test": "1.66.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "concurrently": "^10.1.0",
-    "eslint": "^10.16.0",
-    "eslint-plugin-import-x": "^4.19.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-import-x": "^4.20.3",
     "globals": "^17.15.0",
-    "prettier": "^3.10.2",
-    "testcontainers": "12.2.2",
+    "prettier": "^3.10.3",
+    "testcontainers": "12.2.3",
     "typescript": "6.0.3"
   }
 }
