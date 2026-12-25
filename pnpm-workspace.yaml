@@ -15,6 +15,10 @@ allowBuilds:
 
 # Hold newly published versions for 24h (pnpm 11+ default; explicit for policy).
 minimumReleaseAge: 1440
+# GHSA-w4q2-6pcp-m7vr (DoS via unclosed placeholders in {{- interpolation}).
+# Exact version only; remove after the 24h gate passes.
+minimumReleaseAgeExclude:
+  - i18next@27.2.17
 
 overrides:
   protobufjs: ^7.5.5
