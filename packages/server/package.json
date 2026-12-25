@@ -11,8 +11,8 @@
     "storage:migrate": "node dist/scripts/storage-migrate.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1192.0",
-    "@aws-sdk/s3-request-presigner": "3.1192.0",
+    "@aws-sdk/client-s3": "3.1197.0",
+    "@aws-sdk/s3-request-presigner": "3.1197.0",
     "@fontsource/noto-emoji": "^5.3.3",
     "@fontsource/noto-serif": "^5.3.1",
     "@fontsource/plus-jakarta-sans": "^5.3.1",
@@ -44,7 +44,7 @@
     "@types/pdfkit": "^0.17.7",
     "@types/supertest": "^7.2.1",
     "@types/web-push": "^3.6.4",
-    "mongodb-memory-server": "^12.0.0",
+    "mongodb-memory-server": "^12.1.0",
     "supertest": "^7.3.2",
     "tsx": "^4.23.16",
     "vitest": "^5.1.2"
